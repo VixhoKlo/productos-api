@@ -1,9 +1,3 @@
-# Despliegue de productos-api.
-# El ambiente (dev / prod) se elige con el archivo de variables:
-#   docker compose -p productos-api-dev  --env-file .env.dev  up -d --build
-#   docker compose -p productos-api-prod --env-file .env.prod up -d --build
-# Cada ambiente usa un nombre de proyecto, contenedor y puerto distinto,
-# por lo que ambos pueden coexistir en la misma máquina.
 services:
   api:
     build: .
